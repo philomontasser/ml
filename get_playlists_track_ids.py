@@ -66,7 +66,7 @@ for playlist in playlists:
 songs_set = set()
 
 for result in results:
-    9
+    
     while result:
 
         items = result["items"]
@@ -103,6 +103,9 @@ songs_list = list(songs_set)
 for song in songs_list:
 
     if song:
+
         songs_file.write(song + "\n")
+
     else:
+        
         songs_file.close()
