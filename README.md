@@ -9,7 +9,7 @@ Lecturer: Dr. Batoul Haidar
 
 ## Dataset
 
-The dataset was collected from two public Spotify playlists:
+The dataset was collected from this public Spotify playlist(the accountowning the spotify secrets has to be the creator of the playlist):
 
 - https://open.spotify.com/playlist/4xQBCQxfif0nPTix7tuyXU
 
