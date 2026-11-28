@@ -12,7 +12,6 @@ Lecturer: Dr. Batoul Haidar
 The dataset was collected from two public Spotify playlists:
 
 - https://open.spotify.com/playlist/4xQBCQxfif0nPTix7tuyXU
-- https://open.spotify.com/playlist/5saaDxmOwHXRk1EPP88uxD
 
 Track IDs were read from the playlists with `spotipy` (`get_playlists_track_ids.py`)
 and their audio features were retrieved from the ReccoBeats API
