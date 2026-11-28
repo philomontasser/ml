@@ -1,0 +1,9 @@
+pipeline,model,cv_f1_macro,test_accuracy,test_f1_macro
+Ours (BGMM + 8 features),RandomForest,0.710273996923053,0.8924050632911392,0.7103998806146712
+Ours (BGMM + 8 features),LogisticRegression,0.8103759748001833,0.8987341772151899,0.8030007549301446
+"AI models, our target and split",LogisticRegression,0.8239476133359055,0.8987341772151899,0.8127608729242123
+"AI models, our target and split",RandomForest,0.7445752020757109,0.9018987341772152,0.7803607798218285
+"AI models, our target and split",HistGradientBoosting,0.7603235436210106,0.9050632911392406,0.7727572126653189
+AI end-to-end (its own k=2 labels),LogisticRegression,0.9932000557482589,0.9873417721518988,0.9816492450638792
+AI end-to-end (its own k=2 labels),RandomForest,0.9355684644988539,0.9556962025316456,0.9344165085388995
+AI end-to-end (its own k=2 labels),HistGradientBoosting,0.9524966647196835,0.9556962025316456,0.9364185110663984

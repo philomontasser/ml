@@ -1,0 +1,9 @@
+measure,value
+Adjusted Rand Index (our 11 clusters vs AI 2 clusters),0.16481168308497504
+Normalised Mutual Information,0.17158226842466007
+Our cluster count,11.0
+AI cluster count,2.0
+"Our silhouette, our 8-feature space",0.012450305467369745
+"AI silhouette, its 12-feature space",0.19595641094362462
+"Our silhouette, AI 12-feature space",0.004943298686253885
+"AI silhouette, shared 8-feature space",0.25355761371614555
